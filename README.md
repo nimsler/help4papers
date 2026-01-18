@@ -1,4 +1,4 @@
-# ORange
+# qt_work
 
 It’s Not Just Another Digital VFO - Version 1.0
 
