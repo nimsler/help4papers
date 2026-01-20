@@ -1,4 +1,4 @@
-# qt_work
+# Lynch
 
 It’s Not Just Another Digital VFO - Version 1.0
 
